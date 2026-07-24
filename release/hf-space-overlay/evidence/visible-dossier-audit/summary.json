@@ -1,0 +1,22 @@
+{
+  "git_sha": "e15d58304aa43312ba289b074c40be2676d66880",
+  "command": "uv run --frozen python repro/src/verify_hs.py",
+  "runtime_seconds": 7.542672,
+  "verdicts": {
+    "1": "VERIFIED",
+    "2": "BLOCKED",
+    "3": "VERIFIED",
+    "4": "VERIFIED",
+    "5": "FALSIFIED",
+    "6": "FALSIFIED"
+  },
+  "negative_control_exits": {
+    "claim_1": 1,
+    "claim_2": 1,
+    "claim_3": 1,
+    "claim_4": 1,
+    "claim_5": 1,
+    "claim_6": 1
+  },
+  "artifact_verifier_exit": 0
+}
