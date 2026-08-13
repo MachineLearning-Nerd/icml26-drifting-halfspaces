@@ -1,5 +1,7 @@
 # Publication record
 
+Repository: https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces
+
 Status: **AWAITING LIVE JUDGE**
 
 - Existing Space: `DineshAI/418BWmKIzX`
@@ -9,7 +11,7 @@ Status: **AWAITING LIVE JUDGE**
   `031b53f092c2ff4eef64d8e8a5b9d907956f4176`
 - Published visible-dossier revision:
   `399bc7f2f4ae1b338475026bb2c5300984d739e5`
-- Source experiment branch: `orx/visible-dossier-release-package`
++- Source experiment branch: `release/visible-dossier-package`
 - Source experiment Git SHA:
   `17945bce8937364868a303c04b66b6b2942e04d5`
 - Publication date: `2026-07-24`

@@ -1,18 +1,32 @@
 {
-  "paper": "418BWmKIzX",
-  "arxiv": "2606.11149",
-  "tests_passed": true,
-  "publication_gate_passed": true,
+  "repository": "MachineLearning-Nerd/icml26-drifting-halfspaces",
+  "paper": {
+    "title": "Efficiently Learning Drifting Halfspaces with Massart Noise",
+    "arxiv": "2606.11149v1",
+    "openreview": "418BWmKIzX",
+    "authors": [
+      "Mingchen Ma",
+      "Guyang Cao",
+      "Jelena Diakonikolas",
+      "Ilias Diakonikolas"
+    ]
+  },
+  "claim_verdicts": {
+    "1": "VERIFIED",
+    "2": "BLOCKED",
+    "3": "VERIFIED",
+    "4": "VERIFIED_WITH_RECORDED_DEVIATION",
+    "5": "FALSIFIED_AS_WRITTEN",
+    "6": "FALSIFIED_IMPORTED_TRANSCRIPTION"
+  },
+  "evidence_release_gate_passed": true,
+  "publication_gate_passed": false,
   "release_status": "awaiting_live_judge",
   "candidate_published": true,
   "candidate_judged": false,
   "previous_live_score": "4/12",
   "previous_hf_revision": "031b53f092c2ff4eef64d8e8a5b9d907956f4176",
   "published_hf_revision": "399bc7f2f4ae1b338475026bb2c5300984d739e5",
-  "candidate_verdicts": {
-    "VERIFIED": 3,
-    "FALSIFIED": 2,
-    "BLOCKED": 1
-  },
-  "claimed_score_increase": false
+  "claimed_score_increase": false,
+  "huggingface_compute_used": false
 }

@@ -192,16 +192,16 @@ cost is `$0`.
 
 | Branch | Purpose | Outcome |
 | --- | --- | --- |
-| [`orx/frozen-judged-baseline`](https://github.com/MachineLearning-Nerd/icml26-repro-418BWmKIzX-drifting-halfspaces/tree/orx/frozen-judged-baseline) | Freeze and reproduce the judged verifier | Reproduced the old contradictions; accepted only as a negative control. |
-| [`orx/exact-source-contracts`](https://github.com/MachineLearning-Nerd/icml26-repro-418BWmKIzX-drifting-halfspaces/tree/orx/exact-source-contracts) | Bind claims to source | Claim 6 falsified; Claims 1–5 initially blocked. |
-| [`orx/upper-bound-proof-certificates`](https://github.com/MachineLearning-Nerd/icml26-repro-418BWmKIzX-drifting-halfspaces/tree/orx/upper-bound-proof-certificates) | Localized VC proof | Claim 3 verified. |
-| [`orx/lower-bound-counterexample-certificates`](https://github.com/MachineLearning-Nerd/icml26-repro-418BWmKIzX-drifting-halfspaces/tree/orx/lower-bound-counterexample-certificates) | Exact lower-bound audit | Claim 5 falsified; Claim 4 source defect isolated. |
-| [`orx/claim-1-regret-proof-audit`](https://github.com/MachineLearning-Nerd/icml26-repro-418BWmKIzX-drifting-halfspaces/tree/orx/claim-1-regret-proof-audit) | Algorithmic proof | Claim 1 verified. |
-| [`orx/claim-4-corrected-rcn-lower-bound`](https://github.com/MachineLearning-Nerd/icml26-repro-418BWmKIzX-drifting-halfspaces/tree/orx/claim-4-corrected-rcn-lower-bound) | Independent repaired construction | Claim 4 verified. |
-| [`orx/final-five-claim-cumulative-suite`](https://github.com/MachineLearning-Nerd/icml26-repro-418BWmKIzX-drifting-halfspaces/tree/orx/final-five-claim-cumulative-suite) | Merge and regress all accepted evidence | Five claims resolved; all five mutations rejected. |
-| [`orx/release-candidate-artifacts`](https://github.com/MachineLearning-Nerd/icml26-repro-418BWmKIzX-drifting-halfspaces/tree/orx/release-candidate-artifacts) | Package the report, notebook, formal artifacts, and additive Space overlay | Release candidate; no Hugging Face upload performed. |
-| [`orx/judge-visible-proof-dossiers`](https://github.com/MachineLearning-Nerd/icml26-repro-418BWmKIzX-drifting-halfspaces/tree/orx/judge-visible-proof-dossiers) | Render all six contracts and decisive evidence directly in the logbook | Claim suite and six visibility mutations passed. |
-| [`orx/visible-dossier-release-package`](https://github.com/MachineLearning-Nerd/icml26-repro-418BWmKIzX-drifting-halfspaces/tree/orx/visible-dossier-release-package) | Preserve the 4/12 Space tree and package regenerated visible evidence | New release gate; publication still requires approval. |
+| [`research/frozen-judged-baseline`](https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces/tree/research/frozen-judged-baseline) | Freeze and reproduce the judged verifier | Reproduced the old contradictions; accepted only as a negative control. |
+| [`research/exact-source-contracts`](https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces/tree/research/exact-source-contracts) | Bind claims to source | Claim 6 falsified; Claims 1–5 initially blocked. |
+| [`research/upper-bound-proof-certificates`](https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces/tree/research/upper-bound-proof-certificates) | Localized VC proof | Claim 3 verified. |
+| [`research/lower-bound-counterexample-certificates`](https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces/tree/research/lower-bound-counterexample-certificates) | Exact lower-bound audit | Claim 5 falsified; Claim 4 source defect isolated. |
+| [`research/claim-1-regret-proof`](https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces/tree/research/claim-1-regret-proof) | Algorithmic proof | Claim 1 verified. |
+| [`research/claim-4-corrected-rcn`](https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces/tree/research/claim-4-corrected-rcn) | Independent repaired construction | Claim 4 verified. |
+| [`research/final-five-claim-suite`](https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces/tree/research/final-five-claim-suite) | Merge and regress all accepted evidence | Five claims resolved; all five mutations rejected. |
+| [`release/candidate-artifacts`](https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces/tree/release/candidate-artifacts) | Package the report, notebook, formal artifacts, and additive Space overlay | Release candidate; no Hugging Face upload performed. |
+| [`audit/judge-visible-proof-dossiers`](https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces/tree/audit/judge-visible-proof-dossiers) | Render all six contracts and decisive evidence directly in the logbook | Claim suite and six visibility mutations passed. |
+| [`release/visible-dossier-package`](https://github.com/MachineLearning-Nerd/icml26-drifting-halfspaces/tree/release/visible-dossier-package) | Preserve the 4/12 Space tree and package regenerated visible evidence | New release gate; publication still requires approval. |
 
 ## Assessment
 
